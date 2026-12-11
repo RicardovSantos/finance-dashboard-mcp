@@ -8,6 +8,12 @@ Painel de finanças pessoais (instalável como PWA) com um servidor **MCP soment
 
 ![fluxo](docs/images/fluxo-dados.svg)
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| O app do banco não mostrava o mês por categoria nem as parcelas, e a IA não conseguia responder "quanto sobra este mês". | Painel PWA que lê o banco via Pluggy, sem contar pagamento de fatura, transferência entre contas próprias e investimento em dobro, e um MCP só de leitura. |
+
 ## Experimente em 2 minutos, sem banco nem Pluggy
 
 Precisa de Node 22+.
