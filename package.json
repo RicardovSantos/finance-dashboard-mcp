@@ -1,0 +1,18 @@
+{
+  "name": "fincontrol-mcp",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"API_PORT=3333 npm run dev -w @fincontrol/api\" \"npm run dev -w @fincontrol/web\"",
+    "build": "npm run build -w @fincontrol/api && npm run build -w @fincontrol/web",
+    "start": "npm run start -w @fincontrol/api",
+    "test": "npm test -w @fincontrol/api",
+    "demo": "npm run demo -w @fincontrol/api",
+    "test:pluggy": "node scripts/test-pluggy.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

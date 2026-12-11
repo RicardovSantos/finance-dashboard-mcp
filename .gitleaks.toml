@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Valores falsos usados só nos testes automatizados"
+paths = ['''apps/api/test/''']

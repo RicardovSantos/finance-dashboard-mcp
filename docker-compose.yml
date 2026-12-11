@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"   # só local; para expor use um proxy reverso com HTTPS
+    env_file: .env
+    volumes:
+      - dados:/data
+    restart: unless-stopped
+volumes:
+  dados:
